@@ -73,6 +73,16 @@ cd PettingLLMs
 bash setup.bash
 ```
 
+### Conda / existing environment
+
+`setup.bash` creates a venv by default. If you want to install into an existing environment (e.g., conda), use:
+
+```bash
+conda create -n pettingllms python=3.12
+conda activate pettingllms
+bash setup.bash --no-venv --skip-pytorch --skip-flash-attn
+```
+
 ## 🎯 Quick Start
 
 ### 1) Dataset preparation
